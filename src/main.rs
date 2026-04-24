@@ -104,6 +104,18 @@ fn main() {
         TimerFuture::new(Duration::new(2, 0)).await;
         println!("lmaopisan's Computer: done!");
     });
+    spawner.spawn(async {
+        println!("lmaopisan's Computer: howdy!");
+        // Wait for our timer future to complete after two seconds.
+        TimerFuture::new(Duration::new(2, 0)).await;
+        println!("lmaopisan's Computer: done!");
+    });
+    spawner.spawn(async {
+        println!("lmaopisan's Computer: howdy!");
+        // Wait for our timer future to complete after two seconds.
+        TimerFuture::new(Duration::new(2, 0)).await;
+        println!("lmaopisan's Computer: done!");
+    });
 
     println!("lmaopisan's Computer: hey! hey!");
 
